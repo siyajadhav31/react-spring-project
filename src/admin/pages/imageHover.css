@@ -1,0 +1,24 @@
+.vehicle-image {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  display: block;
+  max-width: 80px; /* keeps images from overflowing initially */
+  border-radius: 5px;
+  z-index: 1;
+}
+
+/* Wrap the image in a container to handle overflow */
+.vehicle-image-container {
+  position: relative;
+  width: 80px;       /* match image width */
+  height: 80px;      /* match image height */
+  overflow: visible; /* allow hover zoom outside container */
+}
+
+/* Hover effect */
+.vehicle-image:hover {
+  transform: scale(2.5);
+  z-index: 999;
+  position: relative;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+}
